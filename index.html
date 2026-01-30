@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Project Genie: Double the Fun — vFix R32D2</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+<header class="topbar">
+  <div class="brand">✨ Project Genie <small>vFix R32D2</small></div>
+</header>
+
+<main id="voice" class="screen active">
+  <div class="genie">
+    <div class="eyes">
+      <span class="eye"></span><span class="eye"></span>
+    </div>
+    <div class="mouth"></div>
+  </div>
+  <p id="status">Ready ✨</p>
+
+  <p id="genieText">Hi! I’m Genie 🧞‍♂️ Do you want to play a game or learn something?</p>
+  <p id="userText"></p>
+
+  <div class="buttons">
+    <button onclick="goGames()">Play a game 🎮</button>
+    <button onclick="learn()">Learn something 🧠</button>
+  </div>
+
+  <button id="mic">🎙️ Tap to Talk</button>
+</main>
+
+<main id="games" class="screen">
+  <h2>Games</h2>
+  <button onclick="absurdica()">📘 Encyclopedia Absurdica</button>
+  <button onclick="dinos()">🦖 All About Dinosaurs</button>
+  <button onclick="home()">⬅ Back</button>
+</main>
+
+<main id="end" class="screen">
+  <h2>End of Demo</h2>
+  <button onclick="home()">Replay Demo</button>
+</main>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>

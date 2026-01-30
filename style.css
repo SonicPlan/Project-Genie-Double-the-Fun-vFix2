@@ -1,0 +1,33 @@
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,system-ui;
+  background:radial-gradient(circle,#2b0b55,#02010a);
+  color:white;
+  text-align:center;
+}
+.topbar{padding:12px;background:#0008}
+.screen{display:none;padding:20px}
+.screen.active{display:block}
+.genie{
+  width:120px;height:120px;margin:20px auto;
+  background:radial-gradient(circle at 30% 30%,#fff,#00aaff);
+  border-radius:50%;position:relative;box-shadow:0 0 25px #55f;
+}
+.eyes{
+  position:absolute;top:40px;width:100%;
+  display:flex;justify-content:space-around;padding:0 30px;
+}
+.eye{width:14px;height:18px;background:#fff;border-radius:50%}
+.mouth{
+  position:absolute;bottom:30px;left:50%;
+  width:30px;height:12px;
+  border-bottom:4px solid #003;
+  border-radius:0 0 30px 30px;
+  transform:translateX(-50%);
+}
+button{
+  margin:8px;padding:12px 18px;
+  border:none;border-radius:20px;
+  font-size:16px;cursor:pointer;
+}
+#mic{background:#ff4fa3;color:white}
